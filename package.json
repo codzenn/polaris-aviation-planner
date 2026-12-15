@@ -1,0 +1,15 @@
+{
+  "name": "polaris-aviation-planner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plan a day with two crews - duty legality, plan selection, replanning and validation.",
+  "scripts": {
+    "build": "tsc",
+    "planner": "node dist/src/index.js",
+    "test": "tsc && node --test dist/test/*.test.js"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "typescript": "^5.4.5"
+  }
+}
